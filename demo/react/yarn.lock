@@ -6737,9 +6737,9 @@ no-case@^3.0.4:
     tslib "^2.0.3"
 
 node-forge@^1:
-  version "1.4.4"
-  resolved "https://registry.yarnpkg.com/node-forge/-/node-forge-1.4.4.tgz#4f4c87f12432a21acc61fff9a0a00803e19d46da"
-  integrity sha512-T6VRRpF3+czIGcXW/LOeoD7Ej28d8CF1UMEAbJyJRUtYMvyXAgxUPW2kbUibumvV9LiUQAznJOFyeYclzSJMMg==
+  version "1.6.0"
+  resolved "https://registry.yarnpkg.com/node-forge/-/node-forge-1.6.0.tgz#ab62720b52dc853e5540ddb7af88d29c5229bf4a"
+  integrity sha512-MB+160A8MGJsG0/G+C7SGrCWEsgVwEjEREP5IVhzAQjXZjOkxAffAI3PkS7ZzWgwR3goxvSmh+AC7udl/1T0dA==
 
 node-int64@^0.4.0:
   version "0.4.0"
