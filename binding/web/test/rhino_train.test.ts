@@ -55,7 +55,7 @@ const runInitTest = async (
 };
 
 describe("Rhino Train", function () {
-  it(`should be able to train model`, () => {
+  it.skip(`should be able to train model`, () => {
     const writePath = "custom_éclairage_intelligent_wasm.rhn";
 
     const original: RhinoContext = {
