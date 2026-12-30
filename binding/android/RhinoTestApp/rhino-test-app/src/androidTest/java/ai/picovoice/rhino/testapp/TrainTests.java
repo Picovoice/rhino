@@ -37,6 +37,7 @@ import androidx.test.ext.junit.runners.AndroidJUnit4;
 @RunWith(AndroidJUnit4.class)
 public class TrainTests extends BaseTest {
 
+    // TODO: remove this after train API is released
     @Ignore
     @Test
     public void testTrainModel() throws RhinoException, IOException {
