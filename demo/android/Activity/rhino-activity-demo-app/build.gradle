@@ -25,7 +25,7 @@ android {
 
     defaultConfig {
         applicationId "ai.picovoice.rhinodemo"
-        minSdkVersion 21
+        minSdkVersion 24
         targetSdkVersion defaultTargetSdkVersion
         versionCode 1
         versionName "1.0"
@@ -121,7 +121,8 @@ dependencies {
     implementation 'androidx.appcompat:appcompat:1.3.0'
     implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
     implementation 'com.google.code.gson:gson:2.10'
-    implementation 'ai.picovoice:rhino-android:4.1.0'
+    // implementation 'ai.picovoice:rhino-android:5.0.0'
+    implementation files('../../../../binding/android/Rhino/rhino/build/outputs/aar/rhino-release.aar')
 }
 
 afterEvaluate {
