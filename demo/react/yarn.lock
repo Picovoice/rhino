@@ -1824,17 +1824,17 @@
     "@nodelib/fs.scandir" "2.1.5"
     fastq "^1.6.0"
 
-"@picovoice/rhino-react@=4.1.0":
-  version "4.1.0"
-  resolved "https://registry.yarnpkg.com/@picovoice/rhino-react/-/rhino-react-4.1.0.tgz#8aa7b1fb6ca98d37a963d9b64870f414e1730a44"
-  integrity sha512-X38ZLmzwZlcfZ3USYm4IpY/qUtlH09NnMM3+6suRn+vstyU6BERrZYjs4tjgeq9TB21MRlO3QpODMtlsCyqbCQ==
+"@picovoice/rhino-react@=5.0.0":
+  version "5.0.0"
+  resolved "https://registry.yarnpkg.com/@picovoice/rhino-react/-/rhino-react-5.0.0.tgz#f27cfacfb78a9ba9a020954ef5a786871de00a47"
+  integrity sha512-5DrfGiSpnZ5nn+xu3IK9vfmIHjh11H+PYrCHDBG81g9NHZs3eQfzIKXVJYNsESVfk+rKVSIfUkimXkt69vNbiA==
   dependencies:
-    "@picovoice/rhino-web" "=4.1.0"
+    "@picovoice/rhino-web" "=5.0.0"
 
-"@picovoice/rhino-web@=4.1.0":
-  version "4.1.0"
-  resolved "https://registry.yarnpkg.com/@picovoice/rhino-web/-/rhino-web-4.1.0.tgz#d5fa2e0f08297eba8d071a0aa77a99c05eda7c92"
-  integrity sha512-4yiv6sIADAphUSw3FV2aavjYKtFsHvzrjxzyAnfNdb7EsBM3FuLA35u3KzU7kbc4B+QMOHN7OalQ5edVGIUw3g==
+"@picovoice/rhino-web@=5.0.0":
+  version "5.0.0"
+  resolved "https://registry.yarnpkg.com/@picovoice/rhino-web/-/rhino-web-5.0.0.tgz#2f80b116fa9fe99f862b7775c9280b021c61d917"
+  integrity sha512-jQP8Llzs9RIcYLadJwog2/119x9/kkjraCI0fpiVpDXqJiHihHe7xbcWP9ZNsN95QFLyPdTXy5jPlzWBy27R/g==
   dependencies:
     "@picovoice/web-utils" "=1.4.4"
     yaml "^2.9.0"

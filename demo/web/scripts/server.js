@@ -5,7 +5,7 @@ const mime = require('mime-types');
 
 const PORT = process.env.PORT || 5000;
 const HOST = '127.0.0.1';  // Listen on localhost
-const publicDir = path.join(__dirname);
+const publicDir = path.join(__dirname, "..");
 
 const server = http.createServer((req, res) => {
   const urlPath = req.url.split('?')[0];
