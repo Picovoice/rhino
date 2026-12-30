@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 60;
+	objectVersion = 54;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -13,6 +13,7 @@
 		1E6041B52A0C30CB00A10522 /* models in Resources */ = {isa = PBXBuildFile; fileRef = 1E6041B22A0C30CB00A10522 /* models */; };
 		1E6041B62A0C30CB00A10522 /* pre-build.sh in Resources */ = {isa = PBXBuildFile; fileRef = 1E6041B32A0C30CB00A10522 /* pre-build.sh */; };
 		1E6041B72A0C30CB00A10522 /* contexts in Resources */ = {isa = PBXBuildFile; fileRef = 1E6041B42A0C30CB00A10522 /* contexts */; };
+		5AAD703130E5AEA300DD2E3E /* Rhino in Frameworks */ = {isa = PBXBuildFile; productRef = 5AAD703030E5AEA300DD2E3E /* Rhino */; };
 		5AEAC6DD30E4531E008C0D85 /* Rhino in Frameworks */ = {isa = PBXBuildFile; productRef = 5AEAC6DC30E4531E008C0D85 /* Rhino */; };
 		BB193E922370C4EC00556136 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB193E912370C4EC00556136 /* AppDelegate.swift */; };
 		BB193E942370C4EC00556136 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB193E932370C4EC00556136 /* SceneDelegate.swift */; };
@@ -62,6 +63,7 @@
 				5AEAC6DD30E4531E008C0D85 /* Rhino in Frameworks */,
 				07580D592EEA2F31009F261E /* Rhino in Frameworks */,
 				078A0D623050CA8700433898 /* Rhino in Frameworks */,
+				5AAD703130E5AEA300DD2E3E /* Rhino in Frameworks */,
 				E1290E5A2CE7E02A001D55B6 /* ios_voice_processor in Frameworks */,
 				E1290E572CE7E021001D55B6 /* Rhino in Frameworks */,
 			);
@@ -158,7 +160,7 @@
 			mainGroup = BB193E852370C4EC00556136;
 			packageReferences = (
 				E1290E582CE7E02A001D55B6 /* XCRemoteSwiftPackageReference "ios-voice-processor" */,
-				5AEAC6DB30E4531E008C0D85 /* XCLocalSwiftPackageReference "../../../../rhino" */,
+				5AAD702F30E5AEA300DD2E3E /* XCRemoteSwiftPackageReference "rhino" */,
 			);
 			productRefGroup = BB193E8F2370C4EC00556136 /* Products */;
 			projectDirPath = "";
@@ -395,13 +397,6 @@
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCLocalSwiftPackageReference section */
-		5AEAC6DB30E4531E008C0D85 /* XCLocalSwiftPackageReference "../../../../rhino" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = ../../../../rhino;
-		};
-/* End XCLocalSwiftPackageReference section */
-
 /* Begin XCRemoteSwiftPackageReference section */
 		07580D572EEA2F31009F261E /* XCRemoteSwiftPackageReference "rhino" */ = {
 			isa = XCRemoteSwiftPackageReference;
@@ -417,6 +412,14 @@
 			requirement = {
 				kind = exactVersion;
 				version = 4.1.0;
+			};
+		};
+		5AAD702F30E5AEA300DD2E3E /* XCRemoteSwiftPackageReference "rhino" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Picovoice/rhino";
+			requirement = {
+				kind = exactVersion;
+				version = 5.0.0;
 			};
 		};
 		E1290E582CE7E02A001D55B6 /* XCRemoteSwiftPackageReference "ios-voice-processor" */ = {
@@ -450,6 +453,11 @@
 		};
 		07C34245304B80BD007EC052 /* Rhino */ = {
 			isa = XCSwiftPackageProductDependency;
+			productName = Rhino;
+		};
+		5AAD703030E5AEA300DD2E3E /* Rhino */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5AAD702F30E5AEA300DD2E3E /* XCRemoteSwiftPackageReference "rhino" */;
 			productName = Rhino;
 		};
 		5AEAC6DC30E4531E008C0D85 /* Rhino */ = {
