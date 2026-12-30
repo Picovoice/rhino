@@ -320,7 +320,7 @@
 			mainGroup = 1E1A57C527CEC84000A05F37;
 			packageReferences = (
 				E1290E5C2CE7E180001D55B6 /* XCRemoteSwiftPackageReference "ios-voice-processor" */,
-				078A0D5D3050CA3600433898 /* XCRemoteSwiftPackageReference "rhino" */,
+				5AEAC6DA30E450EF008C0D85 /* XCLocalSwiftPackageReference "../../../../rhino" */,
 			);
 			productRefGroup = 1E1A57CF27CEC84000A05F37 /* Products */;
 			projectDirPath = "";
@@ -818,6 +818,10 @@
 
 /* Begin XCLocalSwiftPackageReference section */
 		07C34241304B8065007EC052 /* XCLocalSwiftPackageReference "../../../../rhino" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../../../rhino;
+		};
+		5AEAC6DA30E450EF008C0D85 /* XCLocalSwiftPackageReference "../../../../rhino" */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = ../../../../rhino;
 		};
