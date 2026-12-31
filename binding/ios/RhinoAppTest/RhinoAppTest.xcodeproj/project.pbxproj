@@ -320,7 +320,7 @@
 			mainGroup = 1E1A57C527CEC84000A05F37;
 			packageReferences = (
 				E1290E5C2CE7E180001D55B6 /* XCRemoteSwiftPackageReference "ios-voice-processor" */,
-				078A0D5D3050CA3600433898 /* XCRemoteSwiftPackageReference "rhino" */,
+				5AAD703230E5B15600DD2E3E /* XCRemoteSwiftPackageReference "rhino" */,
 			);
 			productRefGroup = 1E1A57CF27CEC84000A05F37 /* Products */;
 			projectDirPath = "";
@@ -838,6 +838,14 @@
 			requirement = {
 				kind = exactVersion;
 				version = 4.0.1;
+			};
+		};
+		5AAD703230E5B15600DD2E3E /* XCRemoteSwiftPackageReference "rhino" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Picovoice/rhino";
+			requirement = {
+				kind = exactVersion;
+				version = 5.0.0;
 			};
 		};
 		E1290E5C2CE7E180001D55B6 /* XCRemoteSwiftPackageReference "ios-voice-processor" */ = {

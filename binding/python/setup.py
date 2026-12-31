@@ -57,7 +57,7 @@ with open(os.path.join(os.path.dirname(__file__), 'README.md'), 'r') as f:
 
 setuptools.setup(
     name="pvrhino",
-    version="4.1.0",
+    version="5.0.0",
     author="Picovoice",
     author_email="hello@picovoice.ai",
     description="Rhino Speech-to-Intent engine.",
@@ -78,6 +78,6 @@ setuptools.setup(
         "Programming Language :: Python :: 3",
         "Topic :: Multimedia :: Sound/Audio :: Speech"
     ],
-    python_requires='>=3.9',
+    python_requires='>=3.10',
     keywords="Speech-to-Intent, voice commands, voice control, speech recognition, natural language understanding"
 )

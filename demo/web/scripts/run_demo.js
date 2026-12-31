@@ -99,7 +99,7 @@ fs.writeFileSync(
 })();`,
 );
 
-child_process.execSync(`node server.js -a localhost -p 5000`, {
+child_process.execSync(`node scripts/server.js -a localhost -p 5000`, {
   shell: true,
   stdio: "inherit",
 });

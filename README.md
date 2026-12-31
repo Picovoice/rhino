@@ -1293,6 +1293,10 @@ pv_rhino_delete(rhino);
 
 ## Releases
 
+### v5.0.0 - December 31st, 2026
+
+- Bugfixes
+
 ### v4.1.0 - September 8th, 2026
 
 - Added support for context wildcard feature

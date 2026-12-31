@@ -1265,10 +1265,10 @@
     "@nodelib/fs.scandir" "2.1.5"
     fastq "^1.6.0"
 
-"@picovoice/rhino-web@=4.1.0":
-  version "4.1.0"
-  resolved "https://registry.yarnpkg.com/@picovoice/rhino-web/-/rhino-web-4.1.0.tgz#d5fa2e0f08297eba8d071a0aa77a99c05eda7c92"
-  integrity sha512-4yiv6sIADAphUSw3FV2aavjYKtFsHvzrjxzyAnfNdb7EsBM3FuLA35u3KzU7kbc4B+QMOHN7OalQ5edVGIUw3g==
+"@picovoice/rhino-web@=5.0.0":
+  version "5.0.0"
+  resolved "https://registry.yarnpkg.com/@picovoice/rhino-web/-/rhino-web-5.0.0.tgz#2f80b116fa9fe99f862b7775c9280b021c61d917"
+  integrity sha512-jQP8Llzs9RIcYLadJwog2/119x9/kkjraCI0fpiVpDXqJiHihHe7xbcWP9ZNsN95QFLyPdTXy5jPlzWBy27R/g==
   dependencies:
     "@picovoice/web-utils" "=1.4.4"
     yaml "^2.9.0"
