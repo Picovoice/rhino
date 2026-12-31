@@ -16,7 +16,6 @@ import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertNotNull;
 import static org.junit.Assert.assertTrue;
 
-import org.junit.Ignore;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.yaml.snakeyaml.Yaml;
@@ -37,8 +36,6 @@ import androidx.test.ext.junit.runners.AndroidJUnit4;
 @RunWith(AndroidJUnit4.class)
 public class TrainTests extends BaseTest {
 
-    // TODO: remove this after train API is released
-    @Ignore
     @Test
     public void testTrainModel() throws RhinoException, IOException {
         String contextPath = getContextFilepath("en/coffee_maker_android.rhn");
