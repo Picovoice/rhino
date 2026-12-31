@@ -15,8 +15,6 @@ import Rhino
 
 class RhinoTrainTests: BaseTest {
     func testTrainModel() throws {
-        throw XCTSkip("Skipping test")
-
         let bundle = Bundle(for: type(of: self))
         let contextPath = bundle.path(forResource: "coffee_maker_ios", ofType: "rhn")!
 
